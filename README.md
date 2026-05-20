@@ -1,0 +1,2 @@
+# Loughatok.ai.tutor
+ITS AI CUSTOMIZED FOR LEARNING ARABIC
